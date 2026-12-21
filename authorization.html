@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таурæгъ — Авторизация</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="site_body">
+
+    <header class="site_header header_bordered">
+        <div class="header_inner">
+            <a href="index.html" class="header_logo">
+                <span class="logo_text">Таурæгъ</span>
+                <img src="img/Bars.svg" alt="" class="logo_icon">
+            </a>
+
+            <a href="index.html" class="header_close">Закрыть ×</a>
+        </div>
+    </header>
+
+    <main class="site_main auth_main">
+
+        <section class="auth_panel auth_panel_reg" id="reg">
+            <div class="auth_inner">
+                <p class="section_label">Личный кабинет / 01</p>
+                <h1 class="auth_title">Регистрация</h1>
+                <p class="auth_desc">Создайте профиль, чтобы возвращаться к любимым сказаниям.</p>
+
+                <div class="auth_tabs">
+                    <a href="#login" class="auth_tab">Вход</a>
+                    <a href="#reg" class="auth_tab auth_tab_active">Регистрация</a>
+                </div>
+
+                <form action="profile.html" method="get" class="auth_form">
+                    <label class="form_label" for="reg_name">Имя</label>
+                    <input class="form_input" id="reg_name" name="name" type="text" placeholder="Введите имя" required>
+
+                    <label class="form_label" for="reg_pass">Пароль</label>
+                    <input class="form_input" id="reg_pass" name="password" type="password" placeholder="Введите пароль" required>
+
+                    <label class="form_label" for="reg_pass2">Повторите пароль</label>
+                    <input class="form_input" id="reg_pass2" type="password" placeholder="Повторите пароль" required>
+
+                    <button class="auth_submit" type="submit">Создать профиль <span class="btn_arrow">→</span></button>
+                </form>
+            </div>
+        </section>
+
+        <section class="auth_panel auth_panel_login" id="login">
+            <div class="auth_inner">
+                <p class="section_label">Личный кабинет / 01</p>
+                <h1 class="auth_title">Вход</h1>
+                <p class="auth_desc">Войдите, чтобы продолжить чтение и сохранить любимые<br>сказания.</p>
+
+                <div class="auth_tabs">
+                    <a href="#login" class="auth_tab auth_tab_active">Вход</a>
+                    <a href="#reg" class="auth_tab">Регистрация</a>
+                </div>
+
+                <form action="profile.html" method="get" class="auth_form">
+                    <label class="form_label" for="login_name">Имя</label>
+                    <input class="form_input" id="login_name" name="name" type="text" placeholder="Введите имя" required>
+
+                    <label class="form_label" for="login_pass">Пароль</label>
+                    <input class="form_input" id="login_pass" name="password" type="password" placeholder="Введите пароль" required>
+
+                    <button class="auth_submit" type="submit">Войти <span class="btn_arrow">→</span></button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

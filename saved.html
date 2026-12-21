@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таурæгъ — Избранное</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="site_body">
+
+    <header class="site_header header_bordered">
+        <div class="header_inner">
+            <a href="index.html" class="header_logo">
+                <span class="logo_text">Таурæгъ</span>
+                <img src="img/Bars.svg" alt="" class="logo_icon">
+            </a>
+
+            <nav class="header_nav">
+                <a href="index.html" class="nav_link">Главная</a>
+                <a href="catalog.html" class="nav_link">Каталог</a>
+                <a href="saints.html" class="nav_link">Покровители</a>
+                <a href="saved.html" class="nav_link nav_link_saved nav_link_active">
+                    <svg class="nav_icon" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+                        <path d="M6 3h12v18l-6-4.2L6 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    </svg>
+                    Избранное
+                </a>
+                <a href="profile.html" class="header_profile">Лæхъуæн</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site_main">
+
+        <section class="content_section saved_section">
+            <p class="section_label">Библиотека / 04</p>
+            <h1 class="saved_title">Избранное</h1>
+            <p class="saved_subtitle">Возвращайтесь к сказаниям, которые хочется перечитать.</p>
+
+            <div class="section_divider"></div>
+
+            <div class="section_head saved_head">
+                <h2 class="section_title section_title_small">Сохранённые сказания</h2>
+                <span class="section_label section_label_right">02 / Сказания</span>
+            </div>
+
+            <div class="saved_grid">
+                <article class="legend_card">
+                    <img src="img/soslan_wheel.png" alt="Сослан и колесо Балсага" class="legend_card_image">
+                    <div class="legend_card_body">
+                        <div class="card_label_row">
+                            <span class="card_label">Сказание / 01</span>
+                            <button class="bookmark_button bookmark_button_active" type="button" aria-label="Убрать из избранного">
+                                <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+                                    <path d="M6 3h12v18l-6-4.2L6 21z" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <h3 class="legend_card_title">Сослан и колесо Балсага</h3>
+                        <p class="legend_card_text">Сказание о воине Сослане, его неуязвимости и роковой встрече с колесом Балсага.</p>
+                    </div>
+                </article>
+
+                <article class="legend_card">
+                    <img src="img/The daughter of Alymbeg from the Alyta clan..png" alt="Дочь Алымбега из рода Алыта" class="legend_card_image">
+                    <div class="legend_card_body">
+                        <div class="card_label_row">
+                            <span class="card_label">Сказание / 02</span>
+                            <button class="bookmark_button bookmark_button_active" type="button" aria-label="Убрать из избранного">
+                                <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+                                    <path d="M6 3h12v18l-6-4.2L6 21z" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <h3 class="legend_card_title">Дочь Алымбега из рода Алыта</h3>
+                        <p class="legend_card_text">Сказание о дочери Алымбега, ставшей предводителем нартов в мужском обличье. Сырдон уже ищет, как раскрыть её тайну.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site_footer footer_compact">
+        <div class="footer_inner">
+            <div class="footer_top">
+                <div class="footer_brand">
+                    <a href="index.html" class="header_logo">
+                        <span class="logo_text">Таурæгъ</span>
+                        <img src="img/Bars.svg" alt="" class="logo_icon">
+                    </a>
+                    <p class="footer_tagline">Виртуальная библиотека Нартского эпоса</p>
+                </div>
+
+                <div class="footer_contacts">
+                    <p>Инстаграм – Tauraghh_dzabah</p>
+                    <p>Телеграм – @Tauraghh</p>
+                    <p>Почта – <a href="mailto:Tauraghh@gmail.com" class="footer_mail_inline">Tauraghh@gmail.com</a></p>
+                </div>
+
+                <div class="footer_feedback">
+                    <a href="mailto:Tauraghh@gmail.com" class="footer_feedback_title">Обратная связь <span class="footer_arrow">↗</span></a>
+                    <p class="footer_feedback_text">Сообщить об ошибке или предложить сказание</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
